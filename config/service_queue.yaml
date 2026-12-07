@@ -84,3 +84,7 @@ endpoints:
   - name: Mizara API
     url: "https://mizara.06222001.xyz"
     <<: *service_queue_preset
+
+  - name: Cresp Solar API
+    url: "https://cresp.06222001.xyz"
+    <<: *service_queue_preset
