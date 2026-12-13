@@ -32,12 +32,6 @@ endpoints:
     url: "https://ronw.06222001.xyz"
     <<: *service_queue_preset
 
-  - name: Nuedelz's Minecraft Server
-    url: "udp://06222001.xyz:47472"
-    <<: *service_queue_preset
-    conditions:
-      - "[CONNECTED] == true"
-
   - name: Joseph's Minecraft Server
     url: "udp://06222001.xyz:50824"
     <<: *service_queue_preset
@@ -50,12 +44,6 @@ endpoints:
     conditions:
       - "[CONNECTED] == true"
 
-  - name: Renzo Luna's Minecraft Server
-    url: "udp://06222001.xyz:40544"
-    <<: *service_queue_preset
-    conditions:
-      - "[CONNECTED] == true"
-
   - name: John Michael's Minecraft Server
     url: "udp://06222001.xyz:50748"
     <<: *service_queue_preset
@@ -64,12 +52,6 @@ endpoints:
 
   - name: Franz's Terraria Server
     url: "udp://06222001.xyz:49989"
-    <<: *service_queue_preset
-    conditions:
-      - "[CONNECTED] == true"
-
-  - name: Sean's Minecraft Server
-    url: "udp://06222001.xyz:32019"
     <<: *service_queue_preset
     conditions:
       - "[CONNECTED] == true"
