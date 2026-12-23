@@ -32,6 +32,12 @@ endpoints:
     url: "https://ronw.06222001.xyz"
     <<: *service_queue_preset
 
+  - name: Minecraft DeceasedCraft
+    url: "udp://06222001.xyz:35671"
+    <<: *service_queue_preset
+    conditions:
+      - "[CONNECTED] == true"
+
   - name: Joseph's Minecraft Server
     url: "udp://06222001.xyz:50824"
     <<: *service_queue_preset
