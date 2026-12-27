@@ -38,6 +38,12 @@ endpoints:
     conditions:
       - "[CONNECTED] == true"
 
+  - name: Franz's Minecraft Server
+    url: "udp://06222001.xyz:57120"
+    <<: *service_queue_preset
+    conditions:
+      - "[CONNECTED] == true"
+
   - name: Joseph's Minecraft Server
     url: "udp://06222001.xyz:50824"
     <<: *service_queue_preset
